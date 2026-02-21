@@ -1,0 +1,238 @@
+/* Basic Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #00ffff;
+    /* Neon blue text */
+    background: #0a0a2a;
+    /* Dark, space-like background */
+    overflow: hidden;
+    /* Hide potential scrollbars from animations */
+}
+
+
+/* Background Animation */
+
+.background-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Simulating the deep space/vortex feel */
+    background: radial-gradient(circle at center, rgba(0, 150, 255, 0.1) 0%, rgba(0, 0, 50, 0.9) 80%);
+    animation: vortex 60s linear infinite;
+    /* Slow, constant rotation */
+    z-index: -1;
+    /* Keep it behind the content */
+}
+
+@keyframes vortex {
+    from {
+        transform: rotate(0deg) scale(1.1);
+    }
+    to {
+        transform: rotate(360deg) scale(1.1);
+    }
+}
+
+
+/* Main Content Styling */
+
+.container {
+    max-width: 600px;
+    margin: 10vh auto;
+    padding: 40px;
+    background: rgba(10, 10, 50, 0.8);
+    /* Semi-transparent dark container */
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+    /* Glowing box shadow */
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    /* Ensure content is above the background */
+    animation: fadeIn 2s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    font-size: 2.5em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #0000ff;
+    /* Neon glow effect */
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    color: #99ffff;
+}
+
+
+/* Input and Button Styling */
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#urlInput {
+    flex-grow: 1;
+    padding: 15px;
+    border: 2px solid #00ffff;
+    border-radius: 8px;
+    background: #00001a;
+    color: #ffffff;
+    font-size: 1em;
+    outline: none;
+    transition: all 0.3s;
+}
+
+#urlInput:focus {
+    box-shadow: 0 0 15px #00ffff;
+}
+
+#generateBtn {
+    padding: 15px 25px;
+    background-color: #00ffff;
+    color: #000000;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+#generateBtn:hover {
+    background-color: #00e0e0;
+    box-shadow: 0 0 20px #00ffff;
+    transform: scale(1.05);
+}
+
+
+/* Output Box Styling */
+
+.output-box {
+    min-height: 150px;
+    padding: 20px;
+    border: 1px dashed #00ffff;
+    background: #00001a;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #99ffff;
+    font-style: italic;
+}
+
+.success-message {
+    color: #00ff00;
+    /* Green for success */
+    margin-top: 15px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+
+/* Owner Mention (WRATH) Section Styling */
+
+.owner-mention {
+    position: absolute;
+    bottom: 20px;
+    right: 30px;
+    text-align: right;
+    font-size: 0.9em;
+    color: #aaaaaa;
+    z-index: 1;
+
+}
+
+/* Animation keyframes niche add karein */
+@keyframes rgb-move {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.wrath-logo span {
+    font-size: 3em;
+    font-weight: 900;
+    display: inline-block;
+    
+    /* Sirf RGB Gradient Text */
+    background: linear-gradient(
+        to right, 
+        #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8b00ff
+    );
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* Sirf smooth color badalne wala animation */
+    animation: rgb-flow 5s linear infinite;
+}
+
+/* Color flow animation keyframes */
+@keyframes rgb-flow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Color flow animation */
+@keyframes rgb-flow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes electricJolt {
+    from {
+        transform: scale(1);
+        opacity: 1;
+        text-shadow: 0 0 5px #00ffff, 0 0 15px #0000ff;
+    }
+    to {
+        transform: scale(1.02);
+        opacity: 0.9;
+        text-shadow: 0 0 10px #00ffff, 0 0 25px #0000ff;
+    }
+}
+
+.credit {
+    margin-top: 5px;
+    font-style: italic;
+    color: #777777;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Converter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="container">
+        <h1>URL to QR Converter</h1>
+        <p class="subtitle">Quickly generate scannable QR Codes from any URL.</p>
+
+        <div class="input-section">
+            <input type="url" id="urlInput" placeholder="Enter URL here (e.g., https://example.com)" required>
+            <button id="generateBtn">Generate QR Code</button>
+        </div>
+
+        <div id="qrCodeOutput" class="output-box">
+            <p>Your QR Code will appear here.</p>
+        </div>
+
+        <p id="message" class="success-message" style="display:none;">QR Code created successfully!</p>
+    </div>
+
+    <div class="owner-mention">
+        <p>A digital creation inspired by the power of:</p>
+        <div class="wrath-logo">
+            <span>WRATH</span>
+        </div>
+        <p class="credit">The concept owner is acknowledged for this design inspiration.</p>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
